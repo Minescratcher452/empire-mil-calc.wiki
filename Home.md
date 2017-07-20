@@ -1,6 +1,6 @@
 Welcome to the empire-mil-calc wiki!
 
-Files needed:
+File links:
 * [E4_Mil_calc.jar](https://github.com/Minescratcher452/empire-mil-calc/raw/master/E4_Mil_Calc.jar)
 * [victory_results.txt](https://github.com/Minescratcher452/empire-mil-calc/blob/master/victory_results.txt)
 * [tie_results.txt](https://github.com/Minescratcher452/empire-mil-calc/blob/master/tie_results.txt)

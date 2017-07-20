@@ -9,6 +9,6 @@ Place all files in the same directory.
 
 ## To add descriptions
 1. Open `victory_results.txt` or `tie_results.txt`
-2. Add your description on a new line - <WINNER> will be replaced by the winner's name, <LOSER> will be replaced by the loser's name
+2. Add your description on a new line - \<WINNER\> will be replaced by the winner's name, \<LOSER\> will be replaced by the loser's name
 3. Increase the number on the first line to equal the number of descriptions
 4. Save the file
